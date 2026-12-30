@@ -1,6 +1,6 @@
 import moduleRoot from 'module-root-sync';
 import path from 'path';
-import loadData from './lib/loadData.ts';
+import loadData from './lib/load-data.ts';
 import type { TSConfig } from './types.ts';
 
 export * from './types.ts';

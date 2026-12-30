@@ -4,8 +4,8 @@ import path from 'path';
 import removeBOM from 'remove-bom-buffer';
 import resolve from 'resolve';
 import type { TSConfig, TSConfigSchema } from '../types.ts';
-import mergeData from './mergeData.ts';
-import parseJSONC from './parseJSONC.ts';
+import mergeData from './merge-data.ts';
+import parseJSONC from './parse-jsonc.ts';
 
 const resolveSync = resolve.sync;
 const moduleRegEx = /^[^./]|^\.[^./]|^\.\.[^/]/;

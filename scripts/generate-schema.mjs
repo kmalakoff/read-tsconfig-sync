@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 
 /**
- * Generates TSConfigSchema.ts from the official SchemaStore JSON schema.
+ * Generates ts-config-schema.ts from the official SchemaStore JSON schema.
  *
  * Usage: node scripts/generate-schema.mjs
  *
@@ -15,7 +15,7 @@ import { fileURLToPath } from 'url';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const SCHEMA_URL = 'https://json.schemastore.org/tsconfig.json';
-const OUTPUT_PATH = join(__dirname, '..', 'src', 'lib', 'TSConfigSchema.ts');
+const OUTPUT_PATH = join(__dirname, '..', 'src', 'lib', 'ts-config-schema.ts');
 
 async function fetchSchema() {
   console.log('Fetching schema from', SCHEMA_URL);
